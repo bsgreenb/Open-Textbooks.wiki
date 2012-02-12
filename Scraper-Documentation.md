@@ -1,8 +1,8 @@
-TextYard knows which books are required for which classes based on scraping of the schools’ bookstore websites.  These websites let students enter their course details and then provide them with a list of associated books.  The book information provided is typically ISBN, Title, Author, Edition, Publisher, and Year.  These sites also indicate the Necessity of each book, for example “Required”, or “Recommended.”  We also scrape the Bookstore Prices (which can be specified as New, Used, or Rentals) from every bookstore system.
+We know which books are required for which classes based on scraping of the schools’ bookstore websites.  These websites let students enter their course details and then provide them with a list of associated books.  The book information provided is typically ISBN, Title, Author, Edition, Publisher, and Year.  These sites also indicate the Necessity of each book, for example “Required”, or “Recommended.”  We also scrape the Bookstore Prices (which can be specified as New, Used, or Rentals) from every bookstore system.
 
 Course details most commonly follow the pattern: Campus -> Term -> Department -> Course -> Section, but there are frequently more complex cases.  Follett bookstores have a hierarchy which can extend as far as: Campus -> Program -> Term -> Division -> Department -> Course -> Section.  We have built the scraping system with consistency in mind; when a bookstore does not have Divisions (which is usually the case), we place a dummy Division in the database nonetheless to maintain simplicity.
 
-TextYard is able to scrape bookstore data from nearly every bookstore in the country (> 99%), because nearly every bookstore uses one of 5 software packages on their websites:
+We are able to scrape bookstore data from nearly every bookstore in the country (> 99%), because nearly every bookstore uses one of 5 software packages on their websites:
 
 * Follett Virtual Bookstore by Follett Higher Education Group -- http://www.fheg.follett.com/virtual/intro.cfm
 * bncollege by Barnes and Nobles -- http://www.bncollege.com/
@@ -11,11 +11,11 @@ TextYard is able to scrape bookstore data from nearly every bookstore in the cou
 * MBS Direct by MBS Service Company -- http://www.mbsdirect.net/index.php
 * Neebo -- http://www.neebo.com/
 
-TextYard has written scrapers for each of the 5 major systems, which completely emulate user traffic.  To the bookstore, our requests look just like a user traversing the Term/Department/Course/Section dropdowns, and eventually viewing their required books.  All scraping is performed live via PHP’s libcurl functions.  Our system caches bookstore responses for 1 week.  You can modify the cache length in `bookstore_functions.php`.
+We have scrapers for each of these 6 major systems, which completely emulate user traffic.  To the bookstore, our requests look just like a user traversing the Term/Department/Course/Section dropdowns, and eventually viewing their required books.  All scraping is performed live via PHP’s libcurl functions.  Our system caches bookstore responses for 1 week.  You can modify the cache length in `bookstore_functions.php`.
 
-IP blocks are avoided using proxies. for low-traffic uses, we recommend using Proxymesh, Amazon EC2, or Rackspace.  Proxymesh works by giving you a rotating Rackspace IP address.  For higher traffic uses, we recommend using either TrustedProxies or HideMyAss.  Both give you thousands of IPs and in our experience you'll be able to scrape tons of data without the possibility of getting IP blocked.  For extra measure, the TextYard scraping code also randomizes the user-agent (see `url_functions.php`).
+IP blocks are avoided using proxies. for low-traffic uses, we recommend using Proxymesh, Amazon EC2, or Rackspace.  Proxymesh works by giving you a rotating Rackspace IP address.  For higher traffic uses, we recommend using either TrustedProxies or HideMyAss.  Both give you thousands of IPs and in our experience you'll be able to scrape tons of data without the possibility of getting IP blocked.  For extra measure, the scraping code also randomizes the user-agent (see `url_functions.php`).
 
-In the following sections, we'll describe how we scrape each of the major systems.  My goal here is that you could quickly and easily implement the TextYard technology in the language of your choice.  You can see how I implemented it in `bookstore_functions.php`, from which the following code snippets are derived.
+In the following sections, we'll describe how we scrape each of the major systems.  My goal here is that you could quickly and easily implement the scraping technology in the language of your choice.  You can see how I implemented it in `bookstore_functions.php`, from which the following code snippets are derived.
 
 ##Follett Virtual Bookstore
 Before you can start fetching class data from a Follet bookstore, you must begin by initializing a session on the storefront’s main page.   In the case of Follets, you will be throttled unless you begin by initializing a session at the Storefrontpage like a regular user would.
@@ -57,9 +57,9 @@ The `Follett_HEOA_Store_Value` is the store_id associated with the given booksto
 * Try generic/frequent values like “Fall+2011”. 
 * Many schools use integer values, so you can use wget or curl to iterate through a range like 1-10,000
 
-TextYard uses each of these methods to identify the bookstore’s Follett_HEOA_Store_Value.  Once we have identified it the first time, subsequent values will usually follow the same naming scheme.  For example, if they use Fall+2011 the first time, they will almost surely use Spring+2012 for the next.
+We use each of these methods to identify the bookstore’s Follett_HEOA_Store_Value.  Once we have identified it the first time, subsequent values will usually follow the same naming scheme.  For example, if they use Fall+2011 the first time, they will almost surely use Spring+2012 for the next.
 
-As was previously mentioned, Follet schools have the most complex way of organizing course data.  TextYard currently addresses this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
+As was previously mentioned, Follet schools have the most complex way of organizing course data.  We currently address this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
 
 One last thing worth noting is that Follett has the most stringent IP-based blocks.  See the README file for some recommended proxy services.
 
