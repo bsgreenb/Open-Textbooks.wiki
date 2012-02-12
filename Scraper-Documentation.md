@@ -61,7 +61,7 @@ We use each of these methods to identify the bookstore’s Follett_HEOA_Store_Va
 
 As was previously mentioned, Follet schools have the most complex way of organizing course data.  We currently address this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
 
-One last thing worth noting is that Follett has the most stringent IP-based blocks.  See the README file for some recommended proxy services.
+One last thing worth noting is that Follett has the most stringent IP-based blocks.  See the beginning of this Wiki for some recommended proxy services.
 
 ##ePOS
 
@@ -174,7 +174,7 @@ bncollege requires that you initialize a session before you request the desired 
 $options = array(CURLOPT_URL => $url .'TBListView', CURLOPT_REFERER => $referer, CURLOPT_POST => true, CURLOPT_POSTFIELDS => 'storeId='. $valuesArr['Store_Value'] .'&langId=-1&catalogId=10001&savedListAdded=true&clearAll=&viewName=TBWizardView&removeSectionId=&mcEnabled=N&section_1='. $valuesArr['Class_Value'] .'&numberOfCourseAlready=0&viewTextbooks.x='. $x .'&viewTextbooks.y='. $y .'&sectionList=newSectionNumber')
 ```
 
-It's worth noting that bncollege employs IP-based blocks.  Avoid them by using proxies.  See the README file for some recommended proxy services.
+It's worth noting that bncollege employs IP-based blocks.  Avoid them by using proxies.  See the beginning of this Wiki for some recommended proxy services.
 
 ##Neebo
 
