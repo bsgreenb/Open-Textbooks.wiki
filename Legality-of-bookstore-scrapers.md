@@ -14,4 +14,4 @@
    * http://en.wikipedia.org/wiki/Web_scraping#Legal_issues
    * http://en.wikipedia.org/wiki/Trespass_to_chattels
 
-* When I first started TextYard I was very afraid of breaking thelaw.  In retrospect, I should have taken the risk right away.  That is my two cents.  Contact me if you  want to discuss the legal issues in more depth (ben@textyard.com), but know that I am no expert and these are just my two cents.
+* When I first started TextYard I was very afraid of breaking the law.  In retrospect, I should have taken the risk right away.  That is my two cents.  Contact me if you  want to discuss the legal issues in more depth (ben@textyard.com), but know that I am no expert.
