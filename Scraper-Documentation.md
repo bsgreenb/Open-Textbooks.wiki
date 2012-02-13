@@ -18,7 +18,7 @@ IP blocks are avoided using proxies. for low-traffic uses, we recommend using Pr
 In the following sections, we'll describe how we scrape each of the major systems.  My goal here is that you could quickly and easily implement the scraping technology in the language of your choice.  You can see how I implemented it in `bookstore_functions.php`, from which the following code snippets are derived.
 
 ##Follett Virtual Bookstore
-Before you can start fetching class data from a Follet bookstore, you must begin by initializing a session on the storefront’s main page.   In the case of Follets, you will be throttled unless you begin by initializing a session at the Storefrontpage like a regular user would.
+Before you can start fetching class data from a Follet bookstore, you must begin by initializing a session on the storefront’s main page.   In the case of Follets, you will be throttled unless you begin by initializing a session at the Storefront page like a regular user would.
 
 Once a session has been initialized, it’s time to start scraping.  These are what each of the subsequent class data scraping requests look like:
 
@@ -138,19 +138,19 @@ CampusHub is relatively straightforward to scrape.  Everything comes from its te
 
 * Initial request to get terms -- 
 ```
-‘http://bookstoreurl.com/textbooks_xml.asp’
+'http://bookstoreurl.com/textbooks_xml.asp’
 ```
 * Getting departments-- 
 ```
-‘http://bookstoreurl.com/textbooks_xml.asp?control=campus&campus='. $campus . '&term='. $term .'&t='. time()
+'http://bookstoreurl.com/textbooks_xml.asp?control=campus&campus='. $campus . '&term='. $term .'&t='. time()
 ```
 * Getting courses -- 
 ```
-‘http://bookstoreurl.com/textbooks_xml.asp?control=department&dept='. $valuesArr['Department_Value'] . '&term='. $term .'&t='. time()
+'http://bookstoreurl.com/textbooks_xml.asp?control=department&dept='. $valuesArr['Department_Value'] . '&term='. $term .'&t='. time()
 ```
 * Getting sections-- 
 ```
-‘http://bookstoreurl.com/textbooks_xml.asp?control=course&course='. $valuesArr['Course_Value'] . '&term='. $term .'&t='. time()
+'http://bookstoreurl.com/textbooks_xml.asp?control=course&course='. $valuesArr['Course_Value'] . '&term='. $term .'&t='. time()
 ```
 * Getting class-books -- 
 ```
