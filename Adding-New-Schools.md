@@ -2,7 +2,7 @@ While we've provided 1,114 schools for you to start with, there are thousands of
 
 The rows you'll need to add for a new school are:
 
-**The Bookstore row:**
+## The Bookstore row
 
 * ``Bookstore_Type_Id`` -- This points to the `Bookstore_Types` table.
 * `StoreFront_URL` -- On which URL are students normally searching for textbooks?
@@ -30,7 +30,7 @@ The rows you'll need to add for a new school are:
    * Follett -- The Follett_HEOA_Store_Value is the store_id associated with the given bookstore. You can extract it from the image URL of the logo on that bookstore’s site. Example: `303` is the Purdue `Follett_HEOA_Store_Value`.  We know this from viewing the source: `<img src="http://images.efollett.com/htmlroot/images/templates/storeLogos/CA/303.gif" id="logo">`.
    * other systems -- Set it to `NULL`
 
-**The Campus row:**
+## The Campus row
 
 * `Bookstore_ID` -- point it to the ID of the bookstore you just added
 * `Campus_Value` -- a campus ID value required by Follet and bncollege systems
@@ -43,7 +43,7 @@ The rows you'll need to add for a new school are:
 * `Location` -- Optional indicator of where the store is located
 * `Enabled` -- Self-explanatory
 
-**Campus_Names:**
+## Campus_Names
 
 Campuses can go by multiple names, for example "IU" and "Indiana University".  Indicate the primary one with `Is_Primary`.  You need a primary Campus_Name for a school to be enabled.
 
