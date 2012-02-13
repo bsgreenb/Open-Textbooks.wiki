@@ -66,3 +66,5 @@ http://www.bkstr.com/webapp/wcs/stores/servlet/booklookServlet?bookstore_id-1=30
 ```
 
 So, in this case, what we need to do is have the scraper get the Terms for this school (Purdue), and then edit them with the valid `Follett_HEOA_Term_Value`s.
+
+We've provided the Berkeley Cal store (`Campus_ID` = 101) as an example of a working Follett store, provided in the .sql data file.  For all other Follett stores you'll have to set the Follett_HEOA_Term_Value yourself, _and keep them up to date as new school terms arrive_.
