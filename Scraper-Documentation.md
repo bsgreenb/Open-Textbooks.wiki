@@ -157,7 +157,7 @@ CampusHub is relatively straightforward to scrape.  Everything comes from its te
 'http://bookstoreurl.com/textbooks_xml.asp?control=section&section='. $valuesArr['Class_Value'] . '&t='. time()
 ```
 
-We get a `<select>` response from the CampusHub XHR which we can parse using PHP DOM functions.
+We get HTML responses from the CampusHub XHRs which we can parse using PHP DOM functions.
 
 ##bncollege
 bncollege requires that you initialize a session before you request the desired field.  The requests for class fields are XHR, while the request for class-items is a POST.  The requests look like this:
