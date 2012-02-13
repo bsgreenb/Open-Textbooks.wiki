@@ -28,7 +28,7 @@ The rows you'll need to add for a new school are:
    * Follett --
    * other systems --
 
-** The Campus row:**
+** The Campus row: **
 
 * `Bookstore_ID` -- point it to the ID of the bookstore you just added
 * `Campus_Value` -- a campus ID value required by Follet and bncollege systems
@@ -41,7 +41,7 @@ The rows you'll need to add for a new school are:
 * `Location` -- Optional indicator of where the store is located
 * `Enabled` -- Self-explanatory
 
-** Campus_Names:**
+** Campus_Names: **
 Campuses can go by multiple names, for example "IU" and "Indiana University".  Indicate the primary one with `Is_Primary`.  You need a primary Campus_Name for a school to be enabled.
 
-** Adding Follett_HEOA_Term_Value to Terms_Cache**
+** Adding Follett_HEOA_Term_Value to Terms_Cache **
