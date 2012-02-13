@@ -8,17 +8,17 @@ The rows you'll need to add for a new school are:
 * `StoreFront_URL` -- On which URL are students normally searching for textbooks?
    * Follets -- Example: Purdue is http://www.bkstr.com/Home/10001-10258-1.  We have to link to the homepage instead of the search form, because Follets doesn't allow direct links.
    * MBS -- Example: http://bookstore.uwm.edu/SelectTermDept.aspx.  Follow this format of bookstoresite.com/SelectTermDept.aspx.
-   * ePOS -- 
+   * ePOS -- Example: http://bookstore.edcc.edu/ePOS?store=336&form=shared3%2ftextbooks%2ftext_browse%2ehtml&design=336&campus=MAIN .  Just follow the textbook link from the main store page.
    * CampusHub -- Example: http://www.fortyninershops.net/buy_main.asp.  Just replace the domain.  Sometimes they move this page, though, so double check that it's the search form.
    * bncollege -- Example: http://iub.bncollege.com/webapp/wcs/stores/servlet/TBWizardView?catalogId=10001&storeId=39052&langId=-1 . Get this URL by clicking the textbook link from the front page.
-   * Neebo --
+   * Neebo -- Example: http://www.neebo.com/uta .  Just the URL from selecting the bookstore from the dropdown list on neebo.com.
 * `Fetch_URL` -- The root URL of where our scraper is scraping from.
    * Follets -- Just always put `http://www.bkstr.com`.
    * MBS -- Example: http://bookstore.uwm.edu/mobile/ .  Replace the (sub)domain of the site for the store you're scraping.  Note how we use the mobile site for scraping.
-   * ePOS --
+   * ePOS -- Example: http://bookstore.edcc.edu/ePOS .  Just replace the domain.
    * CampusHub -- Example: http://www.fortyninershops.net/buy_courselisting.asp.  Replace the domain.  If there's a porblem, ensure that they haven't changed the search submit page.
    * bncollege -- Example: http://iub.bncollege.com/ . Replace "iub" with the specific school subdomain.
-   * Neebo --
+   * Neebo -- Always `http://www.neebo.com/`.  Don't forget the slash at the end.
 * `Store_Value` -- A bookstore ID value required on Follett and bncollege systems
    * Follets -- Example: Purdue is `10258`, a value you can extract from the `Storefront_URL` above.
    * bncollege -- Get this from the URL of the textbook search.  Example: Indiana University is 39052 (see `StoreFront_URL` above).
