@@ -59,7 +59,7 @@ The `Follett_HEOA_Store_Value` is the store_id associated with the given booksto
 
 We use each of these methods to identify the bookstore’s `Follett_Term_Store_Value`.  Once we have identified it the first time, subsequent values will usually follow the same naming scheme.  For example, if they use Fall+2011 the first time, they will almost surely use Spring+2012 for the next.
 
-We test that a `Follett_HEOA_Term_Value` is correct by testing it out on the booklook url.  To illustrate, the URL with the incorrectFollett_HEOA_Term_Value` at 
+We test that a `Follett_HEOA_Term_Value` is correct by testing it out on the booklook url.  To illustrate, the URL with the incorrect `Follett_HEOA_Term_Value` at 
 ```
 http://www.bkstr.com/webapp/wcs/stores/servlet/booklookServlet?bookstore_id-1=303&term_id-1=INCORRECT_VALUE
 ```
