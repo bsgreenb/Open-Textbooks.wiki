@@ -68,6 +68,8 @@ says `**** Unable to find the requested term ****`.  But when we enter a valid `
 http://www.bkstr.com/webapp/wcs/stores/servlet/booklookServlet?bookstore_id-1=303&term_id-1=Spring%202011
 ```
 
+We've provided the Berkeley Cal store (`Campus_ID` = 101) as an example of a working Follett store, provided in the .sql data file.  For all other Follett stores you'll have to set the Follett_HEOA_Term_Value yourself, _and keep them up to date as new school terms arrive_.
+
 Moving on, as was previously mentioned, Follet schools have the most complex way of organizing course data.  We currently address this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
 
 One last thing worth noting is that Follett has the most stringent IP-based blocks.  See the beginning of this Wiki for some recommended proxy services.
