@@ -2,7 +2,7 @@ We know which books are required for which classes based on scraping of the scho
 
 Course details most commonly follow the pattern: Campus -> Term -> Department -> Course -> Section, but there are frequently more complex cases.  Follett bookstores have a hierarchy which can extend as far as: Campus -> Program -> Term -> Division -> Department -> Course -> Section.  We have built the scraping system with consistency in mind; when a bookstore does not have Divisions (which is usually the case), we place a dummy Division in the database nonetheless to maintain simplicity.
 
-We are able to scrape bookstore data from nearly every bookstore in the country (> 99%), because nearly every bookstore uses one of 5 software packages on their websites:
+We are able to scrape bookstore data from nearly every bookstore in the country (> 99%), because nearly every bookstore uses one of 6 software packages on their websites:
 
 * Follett Virtual Bookstore by Follett Higher Education Group -- http://www.fheg.follett.com/virtual/intro.cfm
 * bncollege by Barnes and Nobles -- http://www.bncollege.com/
