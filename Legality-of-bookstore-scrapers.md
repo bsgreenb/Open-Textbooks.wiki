@@ -9,4 +9,9 @@
    4. Many sites lack even a terms of service prohibiting scraping.  This means they have no legal standing in challenging a scraper.  See http://www.chillingeffects.org/linking/faq.cgi#QID596
    5. Several sites such as TextYard, SwoopThat, Chegg, SlugBooks, Bookly, MyEdu, Koofers, etc. have been openly scraping class-book data without any repercussions to date.
 
+* Suggested reading: 
+   * http://content.efollett.com/HEOA/library/HEOATextbookProvision.pdf
+   * http://en.wikipedia.org/wiki/Web_scraping#Legal_issues
+   * http://en.wikipedia.org/wiki/Trespass_to_chattels
+
 * When I first started TextYard I was very afraid of breaking thelaw.  In retrospect, I should have taken the risk right away.  That is my two cents.  Contact me if you  want to discuss the legal issues in more depth (ben@textyard.com), but know that I am no expert and these are just my two cents.
