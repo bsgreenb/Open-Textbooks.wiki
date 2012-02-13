@@ -57,9 +57,18 @@ The `Follett_HEOA_Store_Value` is the store_id associated with the given booksto
 * Try generic/frequent values like “Fall+2011”. 
 * Many schools use integer values, so you can use wget or curl to iterate through a range like 1-10,000
 
-We use each of these methods to identify the bookstore’s Follett_HEOA_Store_Value.  Once we have identified it the first time, subsequent values will usually follow the same naming scheme.  For example, if they use Fall+2011 the first time, they will almost surely use Spring+2012 for the next.
+We use each of these methods to identify the bookstore’s `Follett_Term_Store_Value`.  Once we have identified it the first time, subsequent values will usually follow the same naming scheme.  For example, if they use Fall+2011 the first time, they will almost surely use Spring+2012 for the next.
 
-As was previously mentioned, Follet schools have the most complex way of organizing course data.  We currently address this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
+We test that a `Follett_HEOA_Term_Value` is correct by testing it out on the booklook url.  To illustrate, the URL with the incorrectFollett_HEOA_Term_Value` at 
+```
+http://www.bkstr.com/webapp/wcs/stores/servlet/booklookServlet?bookstore_id-1=303&term_id-1=INCORRECT_VALUE
+```
+says `**** Unable to find the requested term ****`.  But when we enter a valid `Follett_HEOA_Term_Value` it does not give that message:
+```
+http://www.bkstr.com/webapp/wcs/stores/servlet/booklookServlet?bookstore_id-1=303&term_id-1=Spring%202011
+```
+
+Moving on, as was previously mentioned, Follet schools have the most complex way of organizing course data.  We currently address this problem by hardcoding `Program_Value` into the database, as it is not subject to change.  Division is loaded like any other dropdown, and other systems are forced to store a dummy value for it.
 
 One last thing worth noting is that Follett has the most stringent IP-based blocks.  See the beginning of this Wiki for some recommended proxy services.
 
