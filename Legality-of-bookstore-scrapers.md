@@ -1,4 +1,4 @@
-****Important disclaimer: Do not take this as legal advice.  This is just my impression of the legal issues based on my own research.  I am not a lawyer.  I am not responsible for any issues you run into by following what's said here or by using the scrapers.****
+****Important disclaimer: Do not take this as legal advice.  This is just my impression of the legal issues based on my own research and experience.  I am not a lawyer.  I am not responsible for any issues you run into by following what's said here or by using the scrapers.****
 
 * Class-book data is a set of facts, similar to a phonebook.  Therefore the bookstores can't claim copyright on a creative work.  However, scrapers have been prosecuted for scraping facts on the basis of "tresspass by chatell" law.
 
