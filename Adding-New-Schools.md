@@ -47,9 +47,9 @@ The rows you'll need to add for a new school are:
 
 Campuses can go by multiple names, for example "IU" and "Indiana University".  Indicate the primary one with `Is_Primary`.  You need a primary Campus_Name for a school to be enabled.
 
-**Adding Follett_HEOA_Term_Value to Terms_Cache**
+##Adding Follett_HEOA_Term_Value to the Terms_Cache
 
-The `Follet_HEOA_Term_Value` is the hardest part in adding a Follett school to the database, or any school for that matter.  It’s set individually by each school, so there are several ways to discover what it is:
+The `Follet_HEOA_Term_Value` is the hardest part in adding a (Follett) school to the database.  It’s set individually by each school, so there are several ways to discover what it is:
 
 * View the source of the school’s class schedule; much of the time these will match
 * Use Google.  If someone has publicly linked to the booklookServlet before, then its `Follett_HEOA_Term_Value` will be in that link.
