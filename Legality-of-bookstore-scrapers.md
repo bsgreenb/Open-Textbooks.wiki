@@ -7,7 +7,7 @@
    2. In most cases, class-book data is a public record in the sense of being available by Freedom of Information Requests.  In other words, the same data would  be available through a different, but less convenient method.  It would be strange for stores to claim a profit loss due to your scraping when you could have gotten the same data anyways.
    3. The most recent "tresspass to chatell" cases have ruled that scrapers must pay for lost server time or server damages.  See _Intel v. Hamidi (2003)_, _Omega World Travel v. Mummagraphics, Inc_, and _CompuServe Inc. v. Cyber Promotions, Inc_.  So long as your scraping doesn't damage or slow down their servers, it is unlikely that they could extract any reparations in court.
    4. Many sites lack even a terms of service prohibiting scraping.  This means they have no legal standing in challenging a scraper.  See http://www.chillingeffects.org/linking/faq.cgi#QID596
-   5. Several sites such as TextYard, SwoopThat, Chegg, SlugBooks, Bookly, MyEdu, Koofers, etc. have been openly scraping class-book data without any repercussions to date.
+   5. Several sites similar to TextYard have been openly scraping class-book data without any repercussions to date.
 
 * Suggested reading: 
    * http://content.efollett.com/HEOA/library/HEOATextbookProvision.pdf
