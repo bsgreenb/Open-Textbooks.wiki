@@ -7,7 +7,7 @@ We are able to scrape bookstore data from nearly every bookstore in the country 
 * Follett Virtual Bookstore by Follett Higher Education Group -- http://www.fheg.follett.com/virtual/intro.cfm
 * bncollege by Barnes and Nobles -- http://www.bncollege.com/
 * CampusHub by the Nebraska Book Company -- http://www.thecampushub.com/
-* ePOS by Sequoai Retail Systems -- https://www.sequoiars.com/
+* ePOS by Sequoai Retail Systems -- http://www.sequoiars.com/
 * MBS Direct by MBS Service Company -- http://www.mbsdirect.net/index.php
 * Neebo -- http://www.neebo.com/
 
